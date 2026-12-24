@@ -1,10 +1,9 @@
-```html
 <picture>
   <source media="(max-width: 600px)" srcset="assets/boot-mobile.svg">
   <img src="assets/boot.svg" width="100%" alt="PRIYANSHI_OS boot screen. Priyanshi Shah, Computer Science and Business Systems at PDEU, class of 2028. AI systems, backend, distributed systems, developer tooling and open source.">
 </picture>
 
-I'm Priyanshi. I build backend and AI systems, and tools that help developers see what their code (or their agent) is doing.
+I’m Priyanshi. I build backend and AI systems, and tools that help developers see what their code (or their agent) is doing.
 
 ### `$ ls ~/projects`
 
@@ -25,7 +24,7 @@ client ──▶ leader ──▶ WAL ──▶ store
 <details>
 <summary><code>sisyphus/</code> diagnostics for AI agents · FastAPI, Next.js</summary>
 
-Ingests agent execution traces, detects tool loops, retry storms and state cycling, estimates the waste, and uses Gemini to explain the root cause. Because some agents will happily push the same boulder forever.
+Ingests agent execution traces, detects tool loops, retry storms and state cycling, estimates the waste, and uses Gemini to explain the root cause. Some agents also push the same boulder forever.
 
 ```text
 agent trace
@@ -74,10 +73,9 @@ source ─▶ AST ─▶ dependency graph
 - **stratum** [#271](https://github.com/stratum-org/stratum-open/pull/271): report omitted findings in non-quiet summaries
 - **stratum** [#272](https://github.com/stratum-org/stratum-open/pull/272): fix an invalid track record repository and ref
 
-**In review** (as of 24 December 2026)
+**In review** (as of 23 December 2026)
 
 - **mypy** [#22619](https://github.com/python/mypy/pull/22619): `assert_never` argument errors in unreachable code
-- **mypy** [#22722](https://github.com/python/mypy/pull/22722): prevent TypedDict keys from incorrectly matching `*args` parameters
 - **pip** [#14503](https://github.com/pypa/pip/pull/14503): reject candidates with invalid `Requires-Python` metadata
 - **murmury** [#232](https://github.com/GianlucaBave/murmury/pull/232): deterministic precision evaluation framework
 - **wpa** [#115](https://github.com/cadentdev/wpa/pull/115): handle unexpected delete responses
@@ -106,5 +104,4 @@ test   Pytest
 $ sudo shutdown -h now
 shutdown cancelled:
 PRs still waiting for review.
-```
 ```
